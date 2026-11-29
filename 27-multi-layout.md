@@ -756,4 +756,4 @@ app/Views/layouts/user/
 |
 [فهرست مطالب](README.md)
 |
-<!-- [صفحه بعدی: multi-layout  ➡️](27-multi-layout.md) -->
+[صفحه بعدی: post  ➡️](28-post.md)
