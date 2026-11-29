@@ -592,4 +592,4 @@ Deny from all
 |
 [فهرست مطالب](README.md)
 |
-<!-- [صفحه بعدی: post  ➡️](28-post.md) -->
+[صفحه بعدی: pagination  ➡️](30-pagination.md)
