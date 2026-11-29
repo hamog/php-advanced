@@ -485,4 +485,4 @@ core/
 |
 [فهرست مطالب](README.md)
 |
-<!-- [صفحه بعدی: pagination  ➡️](30-pagination.md) -->
+[صفحه بعدی: احرازهویت  ➡️](31-authentication.md)
